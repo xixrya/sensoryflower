@@ -17,7 +17,7 @@ Wiring Program
 
 
 Final Project
-It's IMG_7601)
+(It's IMG_7601 and IMG_7618)
 
 
 
