@@ -4,25 +4,28 @@ I made this project as means to explain botanical elements while making it an ar
 
 
 Full 3D assembly + Render (created in Fusion360)
-(IMG_7604)
-
+(It's IMG_7604 and https://a360.co/4tExjLq) 
 
 
 
 
 
 Wiring Program
+(It's IMG_7619)
 
 
 
 
 Final Project
+It's IMG_7601)
 
 
 
 
 
 Demo Vids!
+(It's IMG_7610.mov)
+
 
 
 
