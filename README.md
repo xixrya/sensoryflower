@@ -26,6 +26,8 @@ Wiring Program
 
 Final Project
 (It's IMG_7601 and IMG_7618)
+<img width="4284" height="5712" alt="IMG_7601 (1)" src="https://github.com/user-attachments/assets/e29b213e-abe0-4e52-a9df-7f1fb0cdc6dc" />
+<img width="4284" height="5712" alt="IMG_7618" src="https://github.com/user-attachments/assets/82d79dc5-147f-4131-99b2-b8c676a620ae" />
 
 
 
