@@ -1,5 +1,7 @@
 
 
+
+
 # sensoryflower
 This eclipse-inspired flower has petals that open and close with how close you are, and a rotatable base that changes with a joystick!
 I made this project as means to explain botanical elements while making it an art installment at the same time! This flower has inspo from this event, as Fallen almost reminds me of a solar eclipse (esp. with Lumi and Sami!). This project's main goal is to mimic of actual sense related flowers work while also making it interactive. 
@@ -35,6 +37,7 @@ Final Project
 
 Demo Vids!
 (It's IMG_7610.mov)
+https://github.com/user-attachments/assets/13240817-dcc1-40f9-aa9f-2e6761871371
 
 
 BOM 
