@@ -22,7 +22,8 @@ https://cad.onshape.com/documents/2c10bf081312f6da1b5fcced/w/455aacf237ba699790b
 Wiring Program
 (It's IMG_7619)
 
-<img width="5712" height="4284" alt="IMG_7619" src="https://github.com/user-attachments/assets/4d4eca8d-116e-4230-ac68-6c35e3575071" />
+<img width="5712" height="4284" alt="IMG_7619" src=<img width="1724" height="1316" alt="IMG_FCA7A15D5661-1" src="https://github.com/user-attachments/assets/b4304cff-52ea-45b3-9957-1d70904ba90b" />
+"https://github.com/user-attachments/assets/4d4eca8d-116e-4230-ac68-6c35e3575071" />
 
 
 
